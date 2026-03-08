@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-poppins: "Poppins", sans-serif;
+  
+  --color-primary: #ff2d75;
+  --color-secondary: #7c6cf5;
+  --color-accent-cyan: #3bb4ff;
+  --color-accent-orange: #ff9f43;
+  --color-bg-light: #f7f7f7;
+  --color-dark: #111111;
+  --color-gray-medium: #555555;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-sans text-dark bg-white;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-poppins;
+  }
+}
+
+.gradient-text {
+  @apply bg-clip-text text-transparent bg-linear-to-r from-primary to-secondary;
+}
+
+.gradient-btn {
+  @apply bg-linear-to-r from-primary to-secondary text-white font-medium px-8 py-3 rounded-full transition-all duration-300 hover:shadow-lg hover:scale-105 active:scale-95;
+}
+
+.section-padding {
+  @apply py-24;
+}
+
+.container-custom {
+  @apply max-w-[1200px] mx-auto px-6;
+}
